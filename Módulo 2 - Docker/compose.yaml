@@ -1,0 +1,6 @@
+services:
+  web-server:
+    build: .
+    container_name: apache
+    ports:
+      - "8080:80"
